@@ -1,0 +1,37 @@
+{
+ "games": [
+  {
+   "id": "kapot",
+   "name": "Kapot",
+   "band": "ochre",
+   "status": "On its way to Steam",
+   "order": 1,
+   "link": {
+    "label": "Join the Discord",
+    "url": "https://discord.gg/smzjDX6Agh"
+   },
+   "updated_at": "2026-12-19T23:09:47.906Z"
+  },
+  {
+   "id": "tetherfall",
+   "name": "Tetherfall",
+   "band": "red",
+   "status": "unannounced",
+   "order": 2
+  },
+  {
+   "id": "mystery",
+   "name": "???",
+   "band": "ink",
+   "status": "unannounced",
+   "order": 3
+  },
+  {
+   "id": "uddevallas-downfall",
+   "name": "Uddevallas Downfall",
+   "band": "blue",
+   "status": "unannounced",
+   "order": 4
+  }
+ ]
+}
